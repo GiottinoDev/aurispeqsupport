@@ -1,4 +1,5 @@
-# Auris PEQ site
+# AurisPEQ: old site address
 
-Static Privacy Policy and Support pages (en, it, de, fr, es, ja) for the App Store.
+These pages send visitors to https://aurispeq.app. Released apps and the App Store link here, so
+they stay online under the same names. The site itself is on the branch `redesign`.
 Edit `build.py`, run `python3 build.py`, commit the generated files.
