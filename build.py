@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """The old address of the AurisPEQ site, kept online because released apps link to its pages.
 
-Every page sends the visitor to the same page on https://aurispeq.app, whose sources are on the
-branch `redesign`. Never rename or remove these files. GitHub Pages cannot answer with a real
+Every page sends the visitor to the same page on https://aurispeq.app. Never rename or remove these files. GitHub Pages cannot answer with a real
 redirect, hence the refresh tag, and a link for browsers that ignore it.
 """
 import pathlib
