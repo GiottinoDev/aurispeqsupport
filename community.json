@@ -1,3 +1,15 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": 2,
+      "headphone": "AirPods Pro 3",
+      "name": "Neutral",
+      "filters": "LS,85,-2.49,0.71;PK,160,1.5,1.4;PK,1700,2.01,1.5;PK,6200,-4,1.4",
+      "tags": [
+        "neutral"
+      ],
+      "origin": "hand",
+      "created": 1798886659
+    }
+  ]
 }
